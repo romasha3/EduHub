@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #eae5fd 0%, #ccc4f4 100%);
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 620px;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(124, 93, 246, 0.12);
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(56, 34, 110, 0.14);
+  padding: 36px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.login-header h1 {
+  font-size: 32px;
+  color: #22193d;
+  margin-bottom: 8px;
+}
+
+.login-message {
+  padding: 11px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.login-message-error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.login-message-success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b4464;
+  margin-top: 6px;
+}
+
+.form__box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #faf8ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 14px;
+  padding: 14px 16px;
+  transition: 0.25s ease;
+}
+
+.form__box:focus-within {
+  border-color: #7c5df6;
+  box-shadow: 0 0 0 4px rgba(124, 93, 246, 0.12);
+}
+
+.form__box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: #22193d;
+}
+
+.form__box input::placeholder {
+  color: #9b95b3;
+}
+
+.form__box i {
+  flex-shrink: 0;
+  font-size: 20px;
+  color: #7d7595;
+}
+
+.toggle-password {
+  cursor: pointer;
+}
+
+.submit-btn {
+  margin-top: 10px;
+  border: 2px solid #6d5df6;
+  border-radius: 14px;
+  padding: 12px;
+  background: #6d5df6;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.submit-btn:hover {
+  color: #6d5df6;
+  background: transparent;
+}
+
+@media (max-width: 700px) {
+  .login-card {
+    padding: 22px;
+  }
+
+  .login-header h1 {
+    font-size: 26px;
+  }
+}

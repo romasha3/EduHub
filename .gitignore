@@ -1,0 +1,27 @@
+# Maven / build files
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded user files
+uploads/avatars/*
+uploads/banners/*
+
+# Keep upload folders
+!uploads/avatars/.gitkeep
+!uploads/banners/.gitkeep
+
+# Environment / secrets
+.env
